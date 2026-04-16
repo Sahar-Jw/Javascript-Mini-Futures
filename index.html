@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./assets/style.css" />
+  <title>L2-Task2-Sahar Jwar</title>
+</head>
+
+<body>
+  <!-- CONTAINER START -->
+  <div class="container">
+    <!-- ========================= Task 1 (Dark/Light) ===================== -->
+    <div class="task task-one">
+      <h4>Dark-Light Mode</h4>
+      -------------------------
+      <div class="dark ">
+        <div class="mood-icon">
+          <img src="./assets/images/icons/moon.svg" class="icon" id="moon" alt="" style="display: none;">
+          <img src="./assets/images/icons/sun.svg" class="icon" id="sun" alt="" >
+        </div>
+        <div class="text">
+          <h1>Hello World</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Et dicta soluta delectus facere non vel quisquam minus ratione reiciendis est.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- ========================= Task 2 (Change Theme) ===================== -->
+    <div class="task task-two">
+      <h4>Change Theme</h4>
+      -------------------------
+      <div class="contain">
+        <div class="colors">
+        <div class="black"></div>
+        <div class="green"></div>
+        <div class="magenta"></div>
+        <div class="purpol"></div>
+      </div>
+      <div class="text">
+        <h1>
+          Hello Word
+        </h1>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Et dicta soluta delectus facere non vel quisquam minus ratione reiciendis est.
+        </p>
+      </div>
+      </div>
+    </div>
+    <!-- ========================= Task 3 (Text Editor) ====================== -->
+    <div class="task task-three">
+      <h4>Text Editor</h4>
+      -------------------------
+
+      <div class="btns">
+        <i class="fa-solid fa-repeat" id="clear" onclick="clearValue()"></i>
+        <i class="fa-solid fa-plus" onclick="plusFontSize()"></i>
+        <i class="fa-solid fa-minus" onclick="minusFontSize()"></i>
+        <i class="fa-solid fa-bold" id="bold" onclick="changFontWeight()"></i>
+        <i class="fa-solid fa-italic" id="italic" onclick="italicFont()"></i>
+        <i class="fa-solid fa-align-left" onclick="align('left')"></i>
+        <i class="fa-solid fa-align-center" onclick="align('center')"></i>
+        <i class="fa-solid fa-align-right" onclick="align('right')"></i>
+        <input type="color" name="color" id="color">
+      </div>
+      <textarea name="note" id="note"></textarea>
+    </div>
+    <!-- ========================= Task 4 (Accordion) =========================== -->
+    <div class="task task-four">
+      <h4>Accordion</h4>
+      -------------------------
+      <div class="container">
+    <div class="item">
+      <div class="question">
+        <h1>What is HTML</h1>
+      </div>
+      <div class="answer">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit voluptatum velit, cum, ipsam impedit dolores vitae nisi animi repellat quae deleniti facere magni. Maiores, consequuntur at corporis tenetur et id.
+      </div>
+    </div>
+    <div class="item">
+      <div class="question">
+        <h1>What is Css?</h1>
+      </div>
+      <div class="answer">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit voluptatum velit, cum, ipsam impedit dolores vitae nisi animi repellat quae deleniti facere magni. Maiores, consequuntur at corporis tenetur et id.
+      </div>
+    </div>
+    <div class="item">
+      <div class="question">
+        <h1>What is JavaScript?</h1>
+      </div>
+      <div class="answer">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit voluptatum velit, cum, ipsam impedit dolores vitae nisi animi repellat quae deleniti facere magni. Maiores, consequuntur at corporis tenetur et id.
+      </div>
+    </div>
+</div>
+    </div>
+    <!-- ========================= Task 5 (choose product) ================= -->
+    <div class="task task-five">
+      <h4>choose product</h4>
+      -------------------------
+      <div class="contain">
+        <div class="imgs">
+          <img src="./assets/images/f4.png" alt="">
+          <img src="./assets/images/f2.png" alt="">
+          <img src="./assets/images/f3.png" alt="">
+          <img src="./assets/images/f1.png" alt="">
+        </div>
+        <div class="show"></div>
+      </div>
+    </div>
+  </div>
+  <!-- CONTAINER END -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="./assets/script.js" defer></script>
+</body>
+
+</html>
